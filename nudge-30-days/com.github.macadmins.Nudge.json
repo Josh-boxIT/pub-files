@@ -18,7 +18,7 @@
         }
       ],
       "requiredInstallationDate": "2027-01-13T18:00:00",
-      "requiredMinimumOSVersion": "27.3",
+      "requiredMinimumOSVersion": "27.3.1",
       "targetedOSVersionsRule": "27"
     },
     {
@@ -29,7 +29,7 @@
         }
       ],
       "requiredInstallationDate": "2027-01-13T18:00:00",
-      "requiredMinimumOSVersion": "26.7.4",
+      "requiredMinimumOSVersion": "26.7.5",
       "targetedOSVersionsRule": "26"
     },
     {
@@ -40,7 +40,7 @@
         }
       ],
       "requiredInstallationDate": "2027-01-13T00:00:01",
-      "requiredMinimumOSVersion": "26.7.4",
+      "requiredMinimumOSVersion": "26.7.5",
       "targetedOSVersionsRule": "default"
     }
   ],
